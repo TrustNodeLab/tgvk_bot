@@ -1,6 +1,6 @@
 {
- "at": "2026-12-21T22:00:18.451Z",
- "day": "2026-12-22",
+ "at": "2026-12-22T22:00:19.702Z",
+ "day": "2026-12-23",
  "schedule": {
   "mode": "auto",
   "windows": [
@@ -236,14 +236,14 @@
   ],
   "counters": {},
   "meta": {
-   "scan_chunk": 0,
+   "scan_chunk": 3,
    "last_fallback": 1786212693282,
    "last_daily_audit": "2026-08-07",
    "last_scan": {
-    "at": "2026-12-21T22:00:11.121Z",
-    "chunk": 3,
+    "at": "2026-12-22T22:00:12.295Z",
+    "chunk": 2,
     "found": 0,
-    "took_ms": 3588
+    "took_ms": 4732
    }
   },
   "blacklist": {
@@ -2618,16 +2618,6 @@
  ],
  "day_metrics": [
   {
-   "date": "2026-11-23",
-   "posts": 3,
-   "vk_views": 0,
-   "vk_likes": 0,
-   "vk_reposts": 0,
-   "tg_members": 13,
-   "vk_members": null,
-   "collected_at": "2026-11-23T18:30:29.632Z"
-  },
-  {
    "date": "2026-11-24",
    "posts": 3,
    "vk_views": 0,
@@ -2909,13 +2899,23 @@
   },
   {
    "date": "2026-12-22",
+   "posts": 2,
+   "vk_views": 0,
+   "vk_likes": 0,
+   "vk_reposts": 0,
+   "tg_members": 13,
+   "vk_members": null,
+   "collected_at": "2026-12-22T17:00:20.039Z"
+  },
+  {
+   "date": "2026-12-23",
    "posts": 0,
    "vk_views": 0,
    "vk_likes": 0,
    "vk_reposts": 0,
    "tg_members": 13,
    "vk_members": null,
-   "collected_at": "2026-12-21T22:00:14.744Z"
+   "collected_at": "2026-12-22T22:00:16.045Z"
   }
  ],
  "content_weights": {
